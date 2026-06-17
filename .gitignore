@@ -1,0 +1,30 @@
+# Environment — never commit real credentials
+.env
+.env.production
+.env.local
+
+# Dependencies
+node_modules/
+
+# Uploaded files — keep folder structure via .gitkeep, not real uploads
+uploads/products/*.jpeg
+uploads/products/*.jpg
+uploads/products/*.png
+uploads/products/*.webp
+uploads/team/*.jpeg
+uploads/team/*.jpg
+uploads/team/*.png
+uploads/team/*.webp
+
+# Runtime / cPanel
+tmp/
+*.log
+passenger_wsgi.py
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Editor
+.vscode/
+.idea/
